@@ -1,0 +1,2 @@
+-- shard-lint — minimal Lua helper module
+-- Author: @zephyr-xo8
